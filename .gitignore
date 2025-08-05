@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+env/
+venv/
+ENV/
+.venv/
+.env/
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# macOS & Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model files
+*.h5
+*.hdf5
+*.keras
+*.pb
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Image files (if generated for visualization)
+*.jpg
+*.jpeg
+*.png
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Matplotlib cache
+.mplconfig/
+
+# VSCode or other IDE configs
+.vscode/
+.idea/
+
+# Output or debug results
+output/
+results/
+*.npy
